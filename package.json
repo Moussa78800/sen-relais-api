@@ -1,0 +1,35 @@
+{
+  "name": "sen-relais-api",
+  "version": "1.0.0",
+  "description": "API pour SEN RELAIS - Réservation de billets d'avion",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "db:init": "ts-node database/init-db.ts",
+    "db:reset": "ts-node database/reset-db.ts"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "amadeus": "^11.0.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.6",
+    "@types/pg": "^8.10.9",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
